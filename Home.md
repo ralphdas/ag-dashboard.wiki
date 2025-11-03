@@ -1,5 +1,7 @@
 # Overview
 
+![ADVGR Logo](https://i.imgur.com/wFTXear.png)
+
 ## 1. Introduction
 
 - **Purpose**: Describe the purpose of the document.
