@@ -1,5 +1,21 @@
 # Overview
 
+## Index
+
+- [1. Introduction](01.introduction.md)
+- [2. Project Overview](02.project-overview.md)
+- [3. User Flows](03.user-flows.md)
+- [4. Architecture Overview](04.architecture-overview.md)
+- [5. Component Design](05.component-design.md)
+- [6. API Design](06.api-design.md)
+- [7. Database Design](07.database-design.md)
+- [8. Interface Design](08.interface-design.md)
+- [9. Deployment Strategy](09.deployment-strategy.md)
+- [10. Security Considerations](10.security.md)
+- [11. Testing Strategy](11.testing.md)
+- [12. Performance Considerations](12.performance.md)
+- [13. Conclusion](13.conclusion.md)
+
 ![ADVGR Logo](https://i.imgur.com/wFTXear.png)
 
 ## 1. Introduction
@@ -40,32 +56,33 @@
 - **Database Schema**: Provide an overview of the database schema, including tables and relationships.
 - **Data Flow**: Explain how data will flow between the application and the database.
 
-## 8. Deployment Strategy
+## 8. Interface Design
+
+- **Components and Layouts**: Outline UI components, layouts, and responsiveness.
+- **Design System**: Define typography, color palette, spacing, and reusable patterns.
+- **Accessibility**: Note WCAG considerations and keyboard navigation.
+
+## 9. Deployment Strategy
 
 - **Hosting**: Describe where the application will be hosted (e.g., Vercel, AWS).
 - **CI/CD Pipeline**: Outline the continuous integration and deployment strategy.
 
-## 9. Security Considerations
+## 10. Security Considerations
 
 - **Authentication and Authorization**: Describe how users will be authenticated and authorized.
 - **Data Protection**: Discuss measures for protecting sensitive data.
 
-## 10. Testing Strategy
+## 11. Testing Strategy
 
 - **Testing Types**: Outline the types of testing that will be performed (unit, integration, end-to-end).
 - **Testing Tools**: List the tools that will be used for testing (e.g., Jest, Cypress).
 
-## 11. Performance Considerations
+## 12. Performance Considerations
 
 - **Optimization Strategies**: Discuss strategies for optimizing performance (e.g., code splitting, caching).
 - **Monitoring**: Describe how performance will be monitored post-deployment.
 
-## 12. Conclusion
+## 13. Conclusion
 
 - **Summary**: Summarize the key points of the document.
 - **Next Steps**: Outline the next steps in the development process.
-
-## 13. Appendices
-
-- **References**: Include any references or resources used in the document.
-- **Glossary**: Define any technical terms or acronyms used.
